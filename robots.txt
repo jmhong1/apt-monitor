@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jmhong1.github.io/apt-monitor/sitemap.xml
